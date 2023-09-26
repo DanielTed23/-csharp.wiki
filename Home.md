@@ -12,7 +12,7 @@ internal class Rektangel
 
 .Constructor
 
- <details>
+ </details>
 
 ```c#
 
