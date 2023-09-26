@@ -5,9 +5,9 @@ Constructor
 ```c#
 
 public NavnPåKlassen()
-        {
+{
             
-        }
-
 }
+
+
 ```
