@@ -3,7 +3,7 @@
  </details>
 
 ```c#
-internal class Rektangel
+internal class KlassenNavn
 {
 
 }
