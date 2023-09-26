@@ -1,4 +1,4 @@
-Constructor
+*Constructor
 
  <details>
 
@@ -10,3 +10,4 @@ public NavnPåKlassen()
 }
 
 ```
+
