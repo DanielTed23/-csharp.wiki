@@ -1,5 +1,6 @@
+3. Eleven kan definere og designe egne klasser.
 
-<>
+ <details>
 
 ```c#
 
