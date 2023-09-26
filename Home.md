@@ -1,6 +1,6 @@
 .Class 
 
- <details>
+ </details>
 
 ```c#
 internal class Rektangel
