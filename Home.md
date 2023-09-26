@@ -1,15 +1,10 @@
-class C#
+ <details>
 
- internal/public/private class NavnPåClass C#
- {
+```c#
 
+public class Fruit()
+{
 
+string fruit = "Banana";
 
-Default Constructor C#
-
-
- public NavnPåClass ()
- {
-     Udregning();
- }
-
+}
