@@ -1,4 +1,4 @@
-*Constructor
+Constructor
 
  <details>
 
