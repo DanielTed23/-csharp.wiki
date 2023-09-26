@@ -1,4 +1,4 @@
-3. Eleven kan definere og designe egne klasser.
+constructor
 
  <details>
 
@@ -10,3 +10,4 @@ public class Fruit()
 string fruit = "Banana";
 
 }
+```
