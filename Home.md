@@ -1,13 +1,13 @@
-constructor
+Constructor
 
  <details>
 
 ```c#
-
-public class Fruit()
-{
-
-string fruit = "Banana";
+'
+public NavnPåKlassen()
+        {
+            
+        }
 
 }
 ```
