@@ -1,5 +1,5 @@
 constructor  
-<details>
+<>
 
 ```c#
 
