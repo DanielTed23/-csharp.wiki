@@ -23,3 +23,14 @@ public NavnPåKlassen()
 
 ```
 
+.Metode
+
+ </details>
+
+```c#
+public void NavnPåMetode()
+{
+
+}
+```
+
