@@ -1,3 +1,13 @@
+.Instance
+
+ </details>
+
+```c#
+
+ Rektangel rektangel = new Rektangel();
+
+```
+
 .Access Modifiers
 
 en class/metode/string osv kan have forskellige access modifiers som fx
