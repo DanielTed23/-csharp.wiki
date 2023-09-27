@@ -1,3 +1,17 @@
+.Data types 
+
+</details>
+
+```c#
+
+string stringVar = "Hello World!!";
+int intVar = 100;
+float floatVar = 10.2f;
+char charVar = 'A';
+bool boolVar = true;
+
+```
+
 .Instance
 
  </details>
