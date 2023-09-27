@@ -2,6 +2,10 @@
 
  </details>
 
+I det her eksempel har jeg lavet en menu hvor brugeren har muligheder for at vælge hvad de vil ind i 
+class som brugeren vælger et rektangel 
+
+
 ```c#
 
  Rektangel rektangel = new Rektangel();
@@ -27,7 +31,7 @@ en class/metode/string osv kan have forskellige access modifiers som fx
  </details>
 
 ```c#
-internal/private/public class Parallelogram
+internal/private/public class NavnPåCl
 {
 
 }
