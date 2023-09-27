@@ -1,4 +1,5 @@
 .Access Modifiers
+
 en class/metode/string osv kan have forskellige access modifiers som fx
 
 [public](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/public)
