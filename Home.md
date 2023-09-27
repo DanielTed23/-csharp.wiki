@@ -1,3 +1,18 @@
+.Access Modifiers
+en class/metode/string osv kan have forskellige access modifiers som fx
+
+[public](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/public)
+[private](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private)
+
+ </details>
+
+```c#
+internal/ class Parallelogram
+{
+
+}
+
+```
 .Class 
 
  </details>
