@@ -17,7 +17,7 @@ en class/metode/string osv kan have forskellige access modifiers som fx
  </details>
 
 ```c#
-internal/ class Parallelogram
+internal/private/public class Parallelogram
 {
 
 }
