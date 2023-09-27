@@ -2,11 +2,17 @@
 
 en class/metode/string osv kan have forskellige access modifiers som fx
 
-[public](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/public)
+[public](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/public):
 
-[private](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private)
+[private](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private):
 
 [protected](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/protected):
+
+[internal](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/internal):
+
+[protected internal](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/protected-internal):
+
+[private protected](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private-protected):
 
  </details>
 
