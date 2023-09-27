@@ -4,7 +4,7 @@
 
 I det her eksempel har jeg lavet en menu hvor brugeren har muligheder for at vælge hvad de vil ind i 
 
-vi er i menu som er i program og brugeren vælger rektangel som går ind i den class der hedder rekangel
+vi er i menu som er i program og brugeren vælger rektangel som går ind i den class der hedder rektangel
 
 ```c#
 
