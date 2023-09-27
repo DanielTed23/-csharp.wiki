@@ -3,6 +3,7 @@
  </details>
 
 I det her eksempel har jeg lavet en menu hvor brugeren har muligheder for at vælge hvad de vil ind i 
+
 class som brugeren vælger et rektangel 
 
 
