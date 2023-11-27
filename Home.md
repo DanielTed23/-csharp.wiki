@@ -89,5 +89,15 @@ public void NavnPåMetode()
 
 }
 ```
+.Eksempel
+
+ </details>
+
+```c#
+public class person
+{
+
+}
+```
 
 
