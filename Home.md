@@ -1,3 +1,5 @@
+
+
 .Data types 
 
 </details>
@@ -87,4 +89,5 @@ public void NavnPåMetode()
 
 }
 ```
+
 
