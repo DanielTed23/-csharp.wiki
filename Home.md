@@ -96,14 +96,18 @@ public void NavnPåMetode()
 ```c#
 public class person
 {
-       private string _navn 
+      //[Access modifier] [ReturnType] [TypeNavn] 
+       private string _navn; 
 
+      //[Constructor] 
+      //[Access modifier] [valueType] [TypeNavn]
        public person (string navn = "Mathias")
        {
+       
        _navn = navn; 
        Person1();
        }
-
+     //[Access modifier] [ReturnType] [TypeNavn] 
      public void Person1()
      {
         Console.WriteLine(_navn);
