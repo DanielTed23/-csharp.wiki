@@ -96,7 +96,18 @@ public void NavnPåMetode()
 ```c#
 public class person
 {
+       private string _navn 
 
+       public person (string navn = "Mathias")
+       {
+       _navn = navn; 
+       Person1();
+       }
+
+     public void Person1()
+     {
+        Console.WriteLine(_navn);
+     }
 }
 ```
 
