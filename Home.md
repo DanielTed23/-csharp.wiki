@@ -111,4 +111,29 @@ public class person
 }
 ```
 
+.Eksempel2
+
+ </details>
+
+```c#
+
+public class person
+{
+   public int alder {get; set;}
+
+   public person (int alder = 20)
+   {
+      Alder = alder;
+      Person1();
+   }
+
+   public void Person1()
+   {
+      Console.WriteLine(alder);
+   }
+
+}
+
+```
+
 
