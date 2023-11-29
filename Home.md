@@ -93,23 +93,31 @@ public void NavnPåMetode()
 
  </details>
 
+
+[https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/types](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/types)
+
 ```c#
+//[Access modifier] [Type] [ClassName]
 public class person
 {
-      //[Access modifier] [ReturnType] [TypeNavn] 
+      //Field 
+      //[Access modifier] [ReturnType] [member/FieldNavn] 
        private string _navn; 
 
       //[Constructor] 
-      //[Access modifier] [valueType] [TypeNavn]
+      //[Access modifier] [TypeNavn/ClassName] [InputParameter]
        public person (string navn = "Mathias")
        {
        
-       _navn = navn; 
+       _navn = navn;
+
+       //[MetodeKald] 
        Person1();
        }
-     //[Access modifier] [ReturnType] [TypeNavn] 
+     //[Access modifier] [ReturnType] [MethodName] 
      public void Person1()
      {
+        //[FieldKald]
         Console.WriteLine(_navn);
      }
 }
@@ -120,20 +128,26 @@ public class person
  </details>
 
 ```c#
-
+//[Access Modifier] [Type] [ClassName]
 public class person
 {
-   public int alder {get; set;}
+   //[Access Modifier] [DataType] [DataName] [Properties]
+   public int Alder {get; set;}
 
+   //[Constructor] 
+   //[Access modifier] [TypeNavn/ClassName] [InputParameter]
    public person (int alder = 20)
    {
       Alder = alder;
+
+      //[MetodeKald]
       Person1();
    }
 
+   //[Access modifier] [ReturnType] [MetodeNavn]
    public void Person1()
    {
-      Console.WriteLine(alder);
+      Console.WriteLine(Alder);
    }
 
 }
