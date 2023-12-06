@@ -173,6 +173,7 @@ foreach (int item in collection)
     Console.WriteLine(item);
 }
 
+.ForeachLoopMedArray2
 
 int[] numbers = {1,2,3,4};
 
@@ -189,6 +190,7 @@ foreach (int number in Numbers)
  </details>
 
 ```c#
+  //instatiere  //defiantion //Counter/tæller
 for(int i = 0; i < 5 = i++);
 {
    Console.WriteLine(i);
@@ -201,9 +203,9 @@ for(int i = 0; i < 5 = i++);
  </details>
 
 ```c#
-
+instantiere
 int count = 0
-
+       
 while (count < 5)
 {
     Console.WriteLine(count);
