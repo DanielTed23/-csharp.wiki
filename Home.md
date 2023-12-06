@@ -59,7 +59,7 @@ internal/private/public class NavnPåCl
  </details>
 
 ```c#
-internal class KlassenNavn
+internal class KlassensNavn
 {
 
 }
