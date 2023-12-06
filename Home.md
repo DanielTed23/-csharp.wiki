@@ -153,4 +153,30 @@ public class person
 }
 ```
 
+.ForeachMedArray
+
+ </details>
+
+```c#
+
+int [] arr = New {1,2,3}
+
+//Måder du kan få den til at hvor mange tal der er 
+//Console.WriteLine(arr.Lenght); 3
+//Console.WriteLine(arr[2]); 3
+
+var collection = arr;
+
+foreach (int item in collection)
+
+{
+    Console.WriteLine(item);
+}
+
+```
+
+
+
+
+
 
