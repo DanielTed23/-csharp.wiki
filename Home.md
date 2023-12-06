@@ -173,6 +173,15 @@ foreach (int item in collection)
     Console.WriteLine(item);
 }
 
+
+int[] numbers = {1,2,3,4};
+
+foreach (int number in Numbers)
+
+{
+    Console.WriteLine(numbers)
+}
+
 ```
 
 .ForLoop
