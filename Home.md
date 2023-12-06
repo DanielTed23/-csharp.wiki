@@ -175,7 +175,17 @@ foreach (int item in collection)
 
 ```
 
+.ForLoop
 
+ </details>
+
+```c#
+for(int i = 0; i < 5 = i++);
+{
+   Console.WriteLine(i);
+}
+
+```
 
 
 
