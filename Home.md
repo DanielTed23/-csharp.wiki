@@ -89,7 +89,7 @@ public void NavnPåMetode()
 
 }
 ```
-.Eksempel
+.Field
 
  </details>
 
@@ -123,7 +123,7 @@ public class person
 }
 ```
 
-.Eksempel2
+.property 
 
  </details>
 
