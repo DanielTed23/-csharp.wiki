@@ -196,7 +196,7 @@ for(int i = 0; i < 5 = i++);
 
 ```
 
-.WhitleLoop
+.WhileLoop
 
  </details>
 
