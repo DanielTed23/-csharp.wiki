@@ -159,7 +159,7 @@ public class person
 
 ```c#
 
-int [] arr = New {1,2,3}
+int[] arr = {1,2,3}
 
 //Måder du kan få den til at hvor mange tal der er 
 //Console.WriteLine(arr.Lenght); 3
