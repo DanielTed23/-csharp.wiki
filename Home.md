@@ -153,7 +153,7 @@ public class person
 }
 ```
 
-.ForeachMedArray
+.ForeachLoopMedArray
 
  </details>
 
@@ -195,6 +195,21 @@ for(int i = 0; i < 5 = i++);
 }
 
 ```
+
+.WhitleLoop
+
+ </details>
+
+```c#
+
+int count = 0
+
+while (count < 5)
+{
+    Console.WriteLine(count);
+    count++;
+}
+
 
 
 
