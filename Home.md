@@ -123,7 +123,7 @@ public class person
 }
 ```
 
-.property 
+.Property 
 
  </details>
 
