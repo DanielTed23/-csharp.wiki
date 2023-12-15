@@ -212,3 +212,25 @@ while (count < 5)
     count++;
 }
 
+
+```
+
+.Emun
+
+ </details>
+
+```c#
+public emun operator
+{
+   plus = 1,
+   minus = 2
+
+}
+
+public void hej()
+{
+  operator.plus
+  int value = int.Parse(operator.plus)
+
+
+}
