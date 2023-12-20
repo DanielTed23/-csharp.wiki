@@ -234,3 +234,21 @@ public void hej()
 
 
 }
+
+```
+
+.if 
+
+ </details>
+
+```c#
+
+int age = Convert.ToInt32(Console.ReadLine());
+
+if (age <= 19)
+{
+
+Console.WriteLine("Take your kindle");
+Console.ReadKey(); 
+
+```
