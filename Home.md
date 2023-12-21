@@ -252,3 +252,18 @@ Console.WriteLine("Take your kindle");
 Console.ReadKey(); 
 
 ```
+.Visual Code Terminal Github Push
+
+ </details>
+
+```c#
+//for at se hvad der er blevet ændret
+git status 
+
+//skriv hvad der er blevet ændret 
+git commit -m " "
+
+//for at push din hjemmeside 
+git push
+
+```
