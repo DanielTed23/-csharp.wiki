@@ -283,3 +283,29 @@ skal man ind og slette index.lock som ligger .git mappe
 
 
 ```
+
+.Filtering Data
+
+ </details>
+
+```c#
+5 < 9
+er 5 mindre end 9?
+
+No (False) forkert
+Yes (True) korrekt
+
+
+5 > 100
+er 50 større end 100
+
+Yes (True) forkert
+No (False) korrekt
+
+```
+
+
+
+
+
+
