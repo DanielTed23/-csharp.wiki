@@ -302,6 +302,13 @@ er 50 større end 100
 Yes (True) forkert
 No (False) korrekt
 
+
+krodille munden vil spise den største 
+15 > 20 så vil munden spise 15 eller 20 den er false da 20 er større og den spiser det største
+7 < 13 her spiser krokodillen det største som er 13 og det er true
+
+true og false 
+
 ```
 
 
