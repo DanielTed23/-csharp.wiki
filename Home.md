@@ -114,6 +114,7 @@ public class person
        //[MetodeKald] 
        Person1();
        }
+     //[Medtode]
      //[Access modifier] [ReturnType] [MethodName] 
      public void Person1()
      {
