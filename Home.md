@@ -132,6 +132,7 @@ public class person
 //[Access Modifier] [Type] [ClassName]
 public class person
 {
+   //[property]
    //[Access Modifier] [DataType] [DataName] [Properties]
    public int Alder {get; set;}
 
@@ -144,7 +145,7 @@ public class person
       //[MetodeKald]
       Person1();
    }
-
+   //[Medtode]
    //[Access modifier] [ReturnType] [MetodeNavn]
    public void Person1()
    {
