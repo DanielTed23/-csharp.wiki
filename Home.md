@@ -132,7 +132,7 @@ public class person
 //[Access Modifier] [Type] [ClassName]
 public class person
 {
-   //[property]
+   //[Property]
    //[Access Modifier] [DataType] [DataName] [Properties]
    public int Alder {get; set;}
 
