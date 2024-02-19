@@ -313,6 +313,32 @@ true og false
 
 ```
 
+.SQL
+
+ </details>
+
+```c#
+
+
+
+En FOREIGN KEY er når man refererer til en primary key i et andet table :)
+
+PRIMARY KEY er unique fordi man kan kun have en entry i den og bliver fx brugt til id
+
+CONSTRAINT bliver fx brugt til et relationship imellem en FOREIGN KEY og PRIMARY KEY som sørger for at man ikke kan slette et 
+table og miste data på et andet
+
+N for NVARCHAR man bruger det så den kan tage æ, å og ø (unicode)
+
+forskellen på VARCHAR(50) og char(50) er at VARCHAR kan varriere i længdene op til 50 og char vil fylde op til 50 med whitespace
+
+IDENTITY tæller op automatisk når sætter ind på id  
+
+EXEC CreateAccount @UserName = 'Admin', @Password = 'Admin', 
+
+```
+
+
 
 
 
