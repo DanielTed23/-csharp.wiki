@@ -32,6 +32,8 @@ vi er i menu som er i program og brugeren vælger rektangel som går ind i den c
 .Gemme noget
 </details>
 
+vi skal have den til at retunere navnet daniel der er lavet en metode som retunere daniel 
+vi kalder metoden i cunstructoren giver den et nyt navn som er x og får den til at printe det i consoleWriteLine 
 ```c#
 public class hejsa()
 {
