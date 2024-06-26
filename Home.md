@@ -29,6 +29,23 @@ vi er i menu som er i program og brugeren vælger rektangel som går ind i den c
 
 ```
 
+.Gemme noget
+</details>
+
+```c#
+public class hejsa()
+{
+     object x = Getperson()
+     Console.WriteLine(x);
+}
+
+public object Getperson()
+{
+    return "daniel";
+}
+
+```
+
 .Access Modifiers
 
 en class/metode/string osv kan have forskellige access modifiers som fx
